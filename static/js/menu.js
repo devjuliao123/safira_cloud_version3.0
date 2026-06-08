@@ -21,8 +21,8 @@ document.addEventListener('DOMContentLoaded', () => {
         link.addEventListener('click', (e) => {
             const href = link.getAttribute('href');
 
-            // If it's a placeholder link (not dashboard or menu index)
-            if (!['/dashboard', '/menu'].includes(href)) {
+            // If it's a placeholder link (not menu index)
+            if (!['/menu'].includes(href)) {
                 showToast(`Navegando para: ${link.innerText.trim()}`);
             }
         });

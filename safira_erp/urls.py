@@ -1,11 +1,12 @@
 from django.contrib import admin
 from django.urls import path, include
+from django.shortcuts import redirect
 from core import views as core_views
 
 urlpatterns = [
+    path("", lambda request: redirect("menu/")),
     path("admin/", admin.site.urls),
     path("menu/", include("menu.urls")),
-    path("dashboard/", include("dashboard.urls")),
 
     path("empresas", core_views.placeholder, name="empresas"),
 
