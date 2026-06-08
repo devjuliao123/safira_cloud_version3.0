@@ -7,9 +7,6 @@ urlpatterns = [
     path("menu/", include("menu.urls")),
     path("dashboard/", include("dashboard.urls")),
 
-    # Organização
-    path("organizacoes", core_views.placeholder, name="organizacoes"),
-    path("grupos", core_views.placeholder, name="grupos"),
     path("empresas", core_views.placeholder, name="empresas"),
 
     # Cadastros
